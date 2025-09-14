@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encomenda - Bolos</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <div class="title">
+         <h1>Confeitaria Wonderland</h1>
+         <p>Faça o seu pedido!</p>  
+    </div>
+    <div class="amarelo"></div>
+    <div class="azul"></div>
+    <div class="verde"></div>
+    <div class="roxo"></div>
+    <div class="vermelho"></div>
+    <div class="container">
+        <div class="header">
+            <p>Formulário</p>
+        </div>
+        <div class="form">
+            <form action="register.php" method="GET">
+                <div class="last-attempt">
+                    <div class="alpha-1">
+                        <label for=name class="alpha-1">Qual é o seu nome?<span class="requiredfield">*</span></label>
+                        <input 
+                            type="text" 
+                            name="name" 
+                            id="name"
+                            placeholder="Digite o seu nome completo"
+                            class="alpha-1"
+                            required/>
+                    </div>
+                    <div class="alpha-1">
+                        <label for="phonenumber" class="alpha-1">Qual é o seu contato?<span class="requiredfield">*</span></label>
+                        <input  name="phonenumber" 
+                                id="phonenumber"
+                                type="number"
+                                placeholder="Digite o seu número de telefone"
+                                class="alpha-1"
+                                required/>
+                    </div>
+                    <div class="alpha-1">
+                        <label for="email" class="alpha-1">Qual é o seu e-mail?<span class="requiredfield">*</span></label>
+                        <input  type="email" 
+                                name="email" 
+                                id="email"
+                                placeholder="Digite o seu e-mail"
+                                class="alpha-1"/>
+                    </div>
+                </div>
+                <div class="form-itens">
+                    <p>Escolha o sabor do seu bolo:<span class="requiredfield"> *</span></p>
+                    <div class="optional-box">
+                        <ul class="optionals-list">
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="vanilla"/>
+                                <label for="vanilla">Baunilha</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="strawberry"/>
+                                <label for="strawberry">Morango</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="prestigio"/>
+                                <label for="prestigio">Prestígio</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="chocolate"/>
+                                <label for="chocolate">Chocolate</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="passionfruit"/>
+                                <label for="passionfruit">Maracujá</label>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="optional-box">
+                        <ul class="optionals-list">
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="coconut"/>
+                                <label for="coconut">Côco</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="peanut"/>
+                                <label for="peanut">Paçoca</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="lemon"/>
+                                <label for="lemon">Limão</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="cream"/>
+                                <label for="cream">Leite ninho</label>
+                            </li>
+                            <li>
+                                <input
+                                    type="radio"
+                                    name="flavor"
+                                    id="corn"/>
+                                <label for="corn">Milho</label>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="form-itens">
+                    <p>Qual tamanho você deseja?</p>
+                    <ul class="optionals-list">
+                        <li>
+                            <input
+                                type="radio"
+                                id="small"
+                                name="size"
+            
+                            />
+                            <label for="small">5 pessoas</label>
+                        </li>
+                        <li>
+                            <input
+                                type="radio"
+                                id="normal"
+                                name="size"                    />
+                            <label for="normal">15 pessoas</label>
+                        </li>
+                        <li>
+                            <input
+                                type="radio"
+                                id="big"
+                                name="size"                    />
+                            <label for="big">30 pessoas</label>
+                        </li>
+                        <li>
+                            <input
+                                type="radio"
+                                id="giant"
+                                name="size"/>
+                            <label for="giant">100 pessoas</label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="form-itens">
+                    <ul class="optionals-list">
+                            <p>Escolha o formato do bolo:<span class="requiredfield"> *</span></p>
+                        <li>
+                            <input
+                            type="radio"
+                            name="format"
+                            id="rectangle"/>
+                            <label for="rectangle">Retangular</label>
+                        </li>
+                        <li>
+                            <input
+                            type="radio"
+                            name="format"
+                            id="round"/>
+                            <label for="round">Redondo</label>
+                        </li>
+                        <li>
+                            <input
+                            type="radio"
+                            name="format"
+                            id="square"/>
+                            <label for="square">Quadrado</label>
+                        </li>
+                        <li>
+                            <input
+                            type="radio"
+                            id="heartshaped"
+                            name="format"/>
+                            <label for="heartshaped">Coração</label>
+                        </li>
+                    </ul>
+                </div>
+                <div class="form-itens">
+                    <p>Escolha a quantidade de recheios:<span class="requiredfield"> *</span></p>
+                    <input
+                        type="number"
+                        required
+                        placeholder="Escolha se você quer um dois sabores de recheio."
+                        min="1"
+                        max="2"/>
+                </div>
+                <div class="form-itens">
+                    <ul class="optionals-list">
+                        <p>Escolha o(s) sabor(es) do(s) recheio(s):<span class="requiredfield"> *</span></p>
+                        <li>
+                            <input
+                            type="checkbox"
+                            name="recheio"
+                            id="chocolate"
+                            />
+                            <label for="chocolate">Chocolate</label>
+                        </li>
+                        <li>
+                            <input
+                                type="checkbox"
+                                name="recheio"
+                                id="cream"/>
+                            <label for="cream">Leite ninho</label>
+                        </li>
+                        <li>
+                            <input
+                                type="checkbox"
+                                name="recheio"
+                                id="sameascake"
+                            />
+                            <label for="sameascake">Do mesmo sabor do bolo (ex.: bolo de maracujá com recheio de creme de maracujá)</label>
+                        </li>
+                    </ul>    
+                </div>
+                <div class="form-itens">
+                    <label for="theme">Digite o tema desejado para o enfeite do bolo<span class="requiredfield"> *</span></label>
+                    <input 
+                        name="theme"
+                        placeholder="Qual é o tema da festa?"
+                        minlength="5"
+                        maxlength="50"
+                        class="block"
+                        required
+                        type="text"/>
+                </div>
+                <div class="form-itens">
+                    <label for="color">Digite a cor principal da decoração do evento:<span class="requiredfield"> *</span></label>
+                    <input
+                        type="text"
+                        name="color"
+                        class="block"
+                        placeholder="Digite a cor tema do evento"
+                        minlength="3"
+                        maxlength="50" />
+                </div>
+                <!-- Fazer o tópico que pergunta sobre qual estilo desejado do bolo, com imagens-->
+                <div class="form-itens">
+                    <label for="event">Para qual evento é o bolo?<span class="requiredfield"> *</span></label>
+                    <input
+                        type="text"
+                        name="event"
+                        class="block"
+                        placeholder="Ex.: festa de aniversário, casamento, etc."
+                        minlength="4"
+                        required/>
+                    </div>
+                </div>
+                <input type="submit" value="Enviar" class="submit-button">
+            </form>
+            <div class="final-box">
+                <p class="texto">Muito obrigado! Você receberá o orçamento por Whatsapp em até duas horas.</p>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+</body>
+</html>
